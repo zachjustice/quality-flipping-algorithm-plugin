@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>QFA • GE and sidebar walkthrough</title>
+<style>
+:root{color-scheme:dark;font:16px/1.35 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;background:#090d12;color:#f4f4f5;--muted:#aab3bf;--gold:#f2bf70}
+*{box-sizing:border-box}
+body{margin:0}
+main{display:flex;align-items:center;justify-content:center;min-height:100svh;gap:28px;padding:18px}
+video{display:block;background:#11161c;aspect-ratio:7/5;max-height:100svh;width:min(1792px,calc(140svh - 51px),calc(100vw - 365px));border-radius:8px;box-shadow:0 14px 42px #0005;outline:1px solid #333942}
+aside{flex:0 0 300px}
+h1{margin:0;font-size:1.55rem;line-height:1.1;letter-spacing:-.035em}
+p{font-size:.9rem;color:var(--muted);line-height:1.46;margin:8px 0 22px}
+h2{font-size:.705rem;text-transform:uppercase;color:var(--muted);letter-spacing:.13em;font-weight:660;margin:20px 0 7px}
+nav{display:grid;gap:2px}
+button{font:inherit;color:#e1e6ec;display:flex;align-items:baseline;gap:14px;text-align:left;border:0;border-radius:6px;padding:8px 11px;background:transparent;cursor:pointer;font-size:.94rem}
+button:hover{background:#1b232e}
+button[aria-current]{background:#2b251f;color:var(--gold)}
+time{font:13px/1.3 ui-monospace,Menlo,monospace;color:var(--muted)}
+button[aria-current] time{color:inherit}
+a{color:var(--gold);text-underline-offset:.195em;font-size:.89rem}
+footer{display:flex;justify-content:space-between;align-items:center;border-top:1px solid #303642;padding-top:16px;margin-top:22px}
+footer div{display:grid;gap:8px}
+select{font:inherit;font-size:.87rem;padding:6px 8px;border:1px solid #373e47;border-radius:6px;background:#141921}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px}
+@media(max-height:885px) and (min-width:1051px){p{margin-bottom:11px}h2{margin:13px 0 4px}button{padding:4px 10px;font-size:.9rem}nav{gap:1px}p{line-height:1.36;font-size:.86rem}footer{margin-top:12px;padding-top:12px}footer div{gap:5px}}
+@media(max-height:730px) and (min-width:1051px){p{font-size:.84rem;margin:5px 0}h1{font-size:1.28rem}h2{margin:9px 0 3px}button{font-size:.86rem;padding:3px 10px}footer{margin-top:10px;padding-top:10px}}
+@media(max-width:1050px),(max-height:656px){main{display:block;padding:10px}video{margin:auto;width:min(100%,calc(140svh - 28px))}aside{margin:24px auto;max-width:960px}aside header,aside footer{grid-column:1/-1}aside header p{margin-bottom:0}aside footer div{display:flex;gap:20px}aside footer{justify-content:flex-start;gap:28px}}
+@media(min-width:880px) and (max-width:1050px),(min-width:880px) and (max-height:656px){aside{display:grid;gap:6px;grid-template-columns:repeat(3,1fr)}button{font-size:.88rem}}
+@media(max-width:879px){aside{max-width:650px}nav{grid-template-columns:repeat(auto-fit,minmax(255px,1fr))}aside footer{justify-content:space-between}aside footer div{display:grid;gap:8px}button{min-height:39px}}
+@media(max-width:550px) and (orientation:portrait){video{position:sticky;top:0;z-index:1}aside{padding:0 6px}p{max-width:44ch}}
+</style>
+<main>
+<video controls playsinline muted autoplay preload="auto" aria-label="Grand Exchange mockup on the left, recorded RuneLite sidebar on the right. Sample offers, click indicators and on-screen explanations." src="QFA-GE-walkthrough.mp4">Open the <a href="QFA-GE-walkthrough.mp4">video</a>.</video>
+<aside>
+<header>
+<h1>GE walkthrough</h1>
+<p>The GE mockup is on the left. The RuneLite plugin runs on the right with sample data.</p>
+</header>
+<section>
+<h2 id="part0">Trading</h2>
+<nav aria-labelledby="part0">
+<button data-slug="overview" data-at="0"><time>0:00</time>Trade Recommendations</button>
+<button data-slug="search" data-at="16.05"><time>0:16</time>Open item search</button>
+<button data-slug="price" data-at="30.25"><time>0:30</time>Click to fill the price</button>
+<button data-slug="quantity" data-at="38.65"><time>0:38</time>Set quantity and confirm</button>
+</nav>
+</section>
+<section>
+<h2 id="part1">Offers and results</h2>
+<nav aria-labelledby="part1">
+<button data-slug="slots" data-at="51.4"><time>0:51</time>Check all eight slots</button>
+<button data-slug="sale" data-at="58.17"><time>0:58</time>Trace the Shark sale</button>
+<button data-slug="collect" data-at="73.07"><time>1:13</time>Collect and check a new sale</button>
+<button data-slug="history" data-at="91.77"><time>1:31</time>Search History</button>
+<button data-slug="stats" data-at="113.23"><time>1:53</time>Explore profit and volume</button>
+</nav>
+</section>
+<section>
+<h2 id="part2">Account states</h2>
+<nav aria-labelledby="part2">
+<button data-slug="account" data-at="138.03"><time>2:18</time>Check free usage</button>
+<button data-slug="offline" data-at="144.63"><time>2:24</time>Go offline and reconnect</button>
+<button data-slug="limit" data-at="156.87"><time>2:36</time>Use the last free buy</button>
+<button data-slug="signout" data-at="171.4"><time>2:51</time>Sign out and link again</button>
+<button data-slug="character" data-at="178.3"><time>2:58</time>Switch characters</button>
+</nav>
+</section>
+<footer>
+<div><a href="QFA-GE-walkthrough.mp4" >Open full MP4 · 21.6 MB</a><a href="QFA-buy-offer.mp4">Watch the 37s buy clip</a></div>
+<select aria-label="Playback speed"><option value="0.75">0.75×</option><option value="1" selected>1× speed</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select>
+</footer>
+</aside>
+</main>
+<script>
+const player=document.querySelector("video"), seq=[...document.querySelectorAll("button[data-at]")];
+const speed=document.querySelector("select");
+function current(){
+  const step=seq.filter(b=>+b.dataset.at<=player.currentTime+0.025).pop();
+  seq.forEach(b=>b===step?b.setAttribute("aria-current","step"):b.removeAttribute("aria-current"));
+}
+function seek(b){
+  if(!b)return;
+  player.currentTime=+b.dataset.at;player.play().catch(()=>{});current();
+  if(matchMedia("(max-width:1050px),(max-height:656px)").matches)player.scrollIntoView({block:"start"});
+}
+function fromHash(){seek(seq.find(b=>b.dataset.slug===location.hash.slice(1)))}
+for(const b of seq)b.onclick=()=>{seek(b);history.replaceState(null,"","#"+b.dataset.slug)};
+speed.onchange=()=>{player.playbackRate=+speed.value};
+player.addEventListener("timeupdate",current);
+player.addEventListener("seeked",current);
+window.addEventListener("hashchange",fromHash);
+if(player.readyState>=1)fromHash();else player.addEventListener("loadedmetadata",fromHash,{once:true});
+current();
+</script>
+</html>
